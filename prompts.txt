@@ -1,0 +1,7 @@
+# Example prompts for Grok Auto Generator
+# One prompt per line, lines starting with # are ignored
+
+A majestic dragon flying over mountains at sunset
+Cute cat wearing astronaut suit in space
+Futuristic cyberpunk city at night with neon lights
+Beautiful tropical beach with crystal clear water

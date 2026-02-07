@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Cookies (sensitive)
+cookies.json
+cookies-grok-com.txt
+
+# Output files
+downloads/*.jpg
+downloads/*.png
+downloads/*.mp4
+
+# Debug files
+*.png
+error.png
+debug-*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
